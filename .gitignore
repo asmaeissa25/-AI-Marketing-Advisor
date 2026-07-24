@@ -4,4 +4,9 @@ backend/uploads/
 __pycache__/
 *.pyc
 .env
+.env.*
+.pytest_cache/
+.venv/
+venv/
+.claude/
 .DS_Store
