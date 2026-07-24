@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "PowerShell($paths = @\\(\"C:\\\\Program Files\\\\Docker\\\\Docker\\\\Docker Desktop.exe\",\"$env:LOCALAPPDATA\\\\Docker\\\\Docker Desktop.exe\"\\); foreach \\($p in $paths\\) { Test-Path $p })",
+      "PowerShell(Start-Process \"C:\\\\Program Files\\\\Docker\\\\Docker\\\\Docker Desktop.exe\")",
+      "PowerShell(Get-ChildItem \"$env:APPDATA\\\\postgresql\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:APPDATA\\\\.pgpass\" -ErrorAction SilentlyContinue; Test-Path \"$env:APPDATA\\\\postgresql\\\\pgpass.conf\"; $env:PGSERVICEFILE; $env:PGPASSFILE; $env:PGSYSCONFDIR)",
+      "PowerShell(Get-WinSystemLocale; Get-Culture | Select-Object Name, DisplayName; [System.Text.Encoding]::Default; chcp)",
+      "Bash(docker exec *)"
+    ]
+  }
+}
